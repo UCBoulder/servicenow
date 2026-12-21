@@ -1,0 +1,10 @@
+servicenow.settings:
+  type: config_object
+  label: 'ServiceNow settings'
+  mapping:
+    drupal_form_list:
+      type: integer
+      label: 'Flag to refresh the Drupal form list from ServiceNow on next cron run'
+    servicenow_api_prod:
+      type: boolean
+      label: 'Use the ServiceNow production API'

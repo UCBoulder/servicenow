@@ -83,8 +83,8 @@ class ServicenowApiCall {
     $this->cache = $cache;
     $this->time = $time;
 
-    $forcedev = !empty($this->requestStack->getCurrentRequest()->get('forcedev')) ?
-                Xss::filter($this->requestStack->getCurrentRequest()->get('forcedev')) :
+    $forcedev = !empty($this->requestStack->getCurrentRequest()->query->get('forcedev')) ?
+                Xss::filter($this->requestStack->getCurrentRequest()->query->get('forcedev')) :
                 0;
 
     $this->meowUrl = $this->meowUrl->getUrl($forcedev);
